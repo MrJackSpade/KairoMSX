@@ -15,5 +15,7 @@ object MsxMedia {
             "tape" to UiText.res(FrontendR.string.kairo_cassette), "hd" to UiText.res(FrontendR.string.kairo_hard_disk)),
         maxBytes = mapOf("rom" to 16L * 1024 * 1024, "fd" to 16L * 1024 * 1024, "tape" to 16L * 1024 * 1024,
             "hd" to 4L * 1024 * 1024 * 1024),
-        guestName = "MSX")
+        guestName = "MSX",
+        // Cartridge ROMs are read-only; disks, tapes and hard disks are the player's to change.
+        readOnly = setOf("rom"))
 }
